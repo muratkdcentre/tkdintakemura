@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer subtle hex/ring accent -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1F2937"
+        android:strokeWidth="4"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z" />
+    <!-- Cyan scale arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M30,42 A26,26 0 0,1 78,42" />
+    <!-- Center bolt / intake fuel emblem -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M57,36 L42,58 L53,58 L49,76 L67,52 L55,52 Z" />
+    <!-- Baseline bar -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M38,80 L70,80 L70,84 L38,84 Z" />
+</vector>
